@@ -1,1 +1,1 @@
-export const API_BASE = "https://project-backend-mu-one.vercel.app/api";
+export const API_BASE = "http://52.66.28.172:3000";
