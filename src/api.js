@@ -1,1 +1,1 @@
-export const API_BASE = "https://<un-backend>.vercel.app/api";
+export const API_BASE = "https://powerhouse-backend2026.vercel.app/api";
